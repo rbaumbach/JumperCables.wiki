@@ -1,1 +1,1 @@
-Welcome to the JumperCables wiki!
+[Changelog](https://github.com/rbaumbach/JumperCables/wiki/Changelog)
