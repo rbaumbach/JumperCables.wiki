@@ -60,7 +60,7 @@ This is the first Version!  This version contains the following:
     1. Disable Gatekeeper auto renewal
   4. Safari configs
     1. Disable auto PDF opening
-    2. Disable auto open safe filedownloading
+    2. Disable auto open safe file downloading
   5. Other configs
     1. Disable Photos from opening automatically
     2. Disable "smart" quotes
